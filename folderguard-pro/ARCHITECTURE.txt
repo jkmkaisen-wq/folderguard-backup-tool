@@ -1,0 +1,25 @@
+FolderGuard Pro - Multi-Language Architecture
+============================================
+
+LANGUAGE ROLES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+C++ (Native Layer)
+  → File system watching (ReadDirectoryChangesW - Windows native API)
+  → File compression (zlib - fastest compression)
+  → File hashing (MD5/SHA256 - detect real changes)
+  → System tray native Windows calls
+  → Registry manipulation (startup)
+  → Named pipe IPC server
+
+Java (Application Layer)
+  → JNI bridge to C++ native code
+  → Business logic & orchestration
+  → Swing GUI (Settings window)
+  → Config management (JSON)
+  → Backup versioning logic
+  → Logging & notifications
+
+HOW THEY COMMUNICATE:
+  Java ←→ JNI (Java Native Interface) ←→ C++ DLL
+  Java ←→ Named Pipe ←→ C++ watcher process

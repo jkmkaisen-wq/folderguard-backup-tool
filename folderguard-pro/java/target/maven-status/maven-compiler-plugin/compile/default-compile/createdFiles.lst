@@ -1,0 +1,12 @@
+com\folderguard\tray\TrayApp$1.class
+com\folderguard\service\BackupService$1.class
+com\folderguard\service\WatcherProcess.class
+com\folderguard\FolderGuardApp.class
+com\folderguard\config\BackupConfig.class
+com\folderguard\jni\NativeWatcher$FileChangeEvent.class
+com\folderguard\service\StartupService.class
+com\folderguard\service\PipeClient.class
+com\folderguard\service\BackupService.class
+com\folderguard\jni\NativeWatcher.class
+com\folderguard\tray\TrayApp$2.class
+com\folderguard\tray\TrayApp.class

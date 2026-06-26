@@ -1,0 +1,33 @@
+folderguard-pro/
+├── java/                          ← Java layer (UI + orchestration)
+│   ├── src/main/java/com/folderguard/
+│   │   ├── FolderGuardApp.java    Main entry point
+│   │   ├── config/
+│   │   │   └── BackupConfig.java  JSON config manager
+│   │   ├── service/
+│   │   │   ├── BackupService.java     Backup orchestrator
+│   │   │   └── StartupService.java    Windows startup
+│   │   ├── jni/
+│   │   │   └── NativeWatcher.java     JNI bridge to C++
+│   │   └── tray/
+│   │       └── TrayApp.java           System tray UI
+│   └── pom.xml
+│
+├── cpp/                           ← C++ layer (native OS file watching)
+│   ├── include/
+│   │   ├── FileWatcher.h          File watcher interface
+│   │   ├── BackupEngine.h         Fast file copy engine
+│   │   └── WinUtils.h             Windows API helpers
+│   └── src/
+│       ├── FileWatcher.cpp        ReadDirectoryChangesW watcher
+│       ├── BackupEngine.cpp       Multi-threaded file copier
+│       ├── WinUtils.cpp           Registry + startup helpers
+│       └── NativeWatcher.cpp      JNI bridge implementation
+│
+├── scripts/
+│   ├── build-cpp.bat              Compiles C++ DLL
+│   ├── build-java.bat             Builds Java JAR
+│   └── build-all.bat              Builds everything
+│
+└── installer/
+    └── install.bat                One-click installer
